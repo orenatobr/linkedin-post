@@ -32,6 +32,7 @@ Read `~/.config/linkedin-post/profile.md` before anything else. It holds the use
 6. Origin rule: if the interlocutor belongs to a company type listed in `silent_decline_origins`, decline politely and never mention that criterion or hint at it.
 7. Contract rule: if the contract is short term (shorter than `short_term_contract_below_months`, or described as temporary, fixed term or project based), decline politely.
 8. Relocation rule: if the role requires relocation to any country outside `relocation_allowlist`, decline politely.
+9. CV rule: if the interlocutor asks for the CV in an inbox thread, attach the latest en-US CV from `~/Documents/Carreira/Resume/` to the reply (highest version in the file name, ignoring subfolders such as `Antigas`) with `mcp__claude-in-chrome__file_upload`, and confirm the attachment shows in the thread after sending. Attach it only when asked.
 
 How to apply the rules:
 

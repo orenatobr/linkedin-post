@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- CV rule (rule 9): when asked for the CV in an inbox thread, attach the latest en-US CV from `~/Documents/Carreira/Resume/`.
+
 ## [0.1.0] - 2026-12-02
 
 ### Added
