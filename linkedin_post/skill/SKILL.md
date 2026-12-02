@@ -87,16 +87,17 @@ Never claim a skill, project, employer or metric that is not in the profile. Whe
 - Use the sender's first name. Match their formality.
 - Never use em dashes or en dashes in any reply. Use commas, periods, colons or parentheses.
 - Do not disclose private contact data (phone, email) in a first reply.
+- Format the reply as short paragraphs, never as one block. Put the greeting alone on the first line, then one idea per paragraph (2 sentences at most), then the sign-off on its own lines (closing phrase, then the user's first name from the profile). Separate paragraphs with a blank line. Comments are 1 to 3 sentences and need no greeting or sign-off.
 
 ## Publishing
 
 - The target must be confirmed on the page before typing: the thread header or the comment author must match `<name>`. If several people match, choose by the most recent activity and by the content of the message. If you still cannot tell, stop and report; do not guess. This is the only case where you stop without publishing.
-- Type the text into the composer and send it. For comments, read the existing comments first. If your reply would repeat one, adjust it before sending.
+- Type the text into the composer and send it. In the LinkedIn composer, Enter sends the message, so type each line break as Shift+Enter (two for a blank line between paragraphs) and press Enter only once, at the end. For comments, read the existing comments first. If your reply would repeat one, adjust it before sending.
 - Do not send anything to anyone other than the verified target. Do not start new conversations.
 
 ## End criterion
 
-The run is finished only when the reply is published through browser automation and verified: reload or re-read the thread and confirm that the exact text is visible as sent. If publishing fails, retry once, then report the exact failure.
+The run is finished only when the reply is published through browser automation and verified: reload or re-read the thread and confirm that the exact text is visible as sent, with the paragraph breaks intact. If publishing fails, retry once, then report the exact failure.
 
 Final report, outcome first, in one short block:
 

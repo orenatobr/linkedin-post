@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Replies were sent as one block of text. The skill now writes short paragraphs (greeting, one idea per paragraph, sign-off) and types line breaks as Shift+Enter in the composer.
+
 ### Added
 
 - CV rule (rule 9): when asked for the CV in an inbox thread, attach the latest en-US CV from `~/Documents/Carreira/Resume/`.
