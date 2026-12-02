@@ -1,0 +1,24 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-02
+
+### Added
+
+- `linkedin-post` skill: answers a LinkedIn inbox message or post comment, invoked as `/linkedin-post [post] <inbox|comment>, <name>`.
+- Recruiter analysis of contract type, end client, budget, work model and job description, asking for whatever is missing.
+- Polite decline rules for low B2B budget, weak background match, silent decline origins, short term contracts and relocation outside an allowlist.
+- Publishing through Chrome browser automation with target verification before sending and a re-read after sending.
+- Private profile template, copied to `~/.config/linkedin-post/profile.md`, so rules and background never enter the repository.
+- `linkedin-post-install` command and `setup.py` packaging, with symlink or copy install into `~/.claude/skills`.
+- Tests for the installer, the skill frontmatter and the no em dash rule.
+- `AGENTS.md` and `CLAUDE.md` for AI agents, plus branch protection on `main` (pull request with owner approval, owner can bypass).
+
+[Unreleased]: https://github.com/orenatobr/linkedin-post/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/orenatobr/linkedin-post/releases/tag/v0.1.0
