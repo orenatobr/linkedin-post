@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Mirroring rule (rule 10): the reply carries a greeting or a sign-off only when the interlocutor's last message does, in an equivalent form.
 - CV rule (rule 9): when asked for the CV in an inbox thread, attach the latest en-US CV from `~/Documents/Carreira/Resume/`.
 
 ## [0.1.0] - 2026-12-02

@@ -33,6 +33,7 @@ Read `~/.config/linkedin-post/profile.md` before anything else. It holds the use
 7. Contract rule: if the contract is short term (shorter than `short_term_contract_below_months`, or described as temporary, fixed term or project based), decline politely.
 8. Relocation rule: if the role requires relocation to any country outside `relocation_allowlist`, decline politely.
 9. CV rule: if the interlocutor asks for the CV in an inbox thread, attach the latest en-US CV from `~/Documents/Carreira/Resume/` to the reply (highest version in the file name, ignoring subfolders such as `Antigas`) with `mcp__claude-in-chrome__file_upload`, and confirm the attachment shows in the thread after sending. Attach it only when asked.
+10. Mirroring rule: open with a greeting (for example "Hi <their first name>,") only if the interlocutor's last message opens with one, and close with a sign-off (for example "Best regards," plus the user's first name) only if their last message ends with one. Decide each part separately and use an equivalent form in their language and register. Declines follow this rule too.
 
 How to apply the rules:
 
@@ -87,7 +88,7 @@ Never claim a skill, project, employer or metric that is not in the profile. Whe
 - Use the sender's first name. Match their formality.
 - Never use em dashes or en dashes in any reply. Use commas, periods, colons or parentheses.
 - Do not disclose private contact data (phone, email) in a first reply.
-- Format the reply as short paragraphs, never as one block. Put the greeting alone on the first line, then one idea per paragraph (2 sentences at most), then the sign-off on its own lines (closing phrase, then the user's first name from the profile). Separate paragraphs with a blank line. Comments are 1 to 3 sentences and need no greeting or sign-off.
+- Format the reply as short paragraphs, never as one block. One idea per paragraph (2 sentences at most), separated by a blank line. Greeting and sign-off follow rule 10: when present, the greeting goes alone on the first line and the sign-off on its own lines (closing phrase, then the user's first name from the profile). Comments are 1 to 3 sentences.
 
 ## Publishing
 
