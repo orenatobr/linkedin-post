@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The writing style no longer asks for the sender's first name unconditionally: it applies only when rule 10 calls for a greeting.
 - Replies were sent as one block of text. The skill now writes short paragraphs (greeting, one idea per paragraph, sign-off) and types line breaks as Shift+Enter in the composer.
 
 ### Added
