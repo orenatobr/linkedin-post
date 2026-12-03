@@ -31,7 +31,7 @@ Examples:
 
 ### `post`
 
-- Researches recent trends from leading AI researchers on X, papers on Google Scholar and discussions on Reddit.
+- Researches recent trends from leading AI researchers on X, papers on Google Scholar and discussions on Hacker News.
 - Reads each source before citing it, and always ends the post with its sources and links.
 - Never builds a new insight on a source it already used.
 
