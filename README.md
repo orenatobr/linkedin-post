@@ -1,27 +1,51 @@
 # linkedin-post
 
-A [Claude Code](https://claude.com/claude-code) skill that answers LinkedIn inbox messages and post comments for you, and publishes the reply through Chrome browser automation.
+A [Claude Code](https://claude.com/claude-code) skill that answers LinkedIn inbox messages and threads, writes posts with cited AI insights and comments on posts for you, publishing through Chrome browser automation.
 
-```text
-/linkedin-post [post] <inbox|comment>, <name>
-```
+| Command | What it does |
+| --- | --- |
+| `/linkedin-post inbox, <name>` | Replies to an inbox message. |
+| `/linkedin-post answer, <name>` | Answers a comment thread. |
+| `/linkedin-post post` | Publishes a post of yours with an insight on AI trends, with sources. |
+| `/linkedin-post comment` | Comments on a post by a senior researcher or recruiter. |
 
 Examples:
 
 ```text
 /linkedin-post inbox, Jane Doe
-/linkedin-post post comment, John Smith
+/linkedin-post answer, John Smith
+/linkedin-post post
+/linkedin-post comment
 ```
+
+`answer, <name>` replaces the former `comment, <name>` and `post comment, <name>`.
 
 ## What it does
 
-- Reads the thread or comment from `<name>`.
+### `inbox` and `answer`
+
+- Reads the message or thread from `<name>`.
 - Replies in the interlocutor's language.
 - For recruiters, checks five items: contract type, end client, budget, work model (remote or hybrid) and job description. It asks for what is missing.
 - Declines politely when your private rules say so: low budget, weak match with your background, short term contract, relocation outside your allowed countries, or a company type you configured for silent decline.
-- Publishes the reply with Chrome browser automation, then re-reads the thread to confirm it was sent.
 
-The skill stops without publishing in one case only: it cannot confirm that the thread or comment belongs to `<name>`.
+### `post`
+
+- Researches recent trends from leading AI researchers on X, papers on Google Scholar and discussions on Reddit.
+- Reads each source before citing it, and always ends the post with its sources and links.
+- Never builds a new insight on a source it already used.
+
+### `comment`
+
+- Looks for a recent post by a senior AI researcher or recruiter based in the United States, Canada, Ireland, the United Kingdom or Australia.
+- Publishes one short comment that responds to the post and invites a reply.
+- Never comments twice on the same thread.
+
+Every mode publishes without asking for confirmation, then re-reads the page to confirm the text was sent. It stops without publishing on a malformed command, when it cannot verify the target, or when it finds no fresh source or thread.
+
+## History
+
+`post` and `comment` record used sources and commented threads in `~/.config/linkedin-post/history.tsv`, through `linkedin_post/skill/history.py`. The helper normalizes common URL variants (X and Twitter, arXiv abstract and PDF, Reddit, LinkedIn permalinks), so the same item is recognized under a different link. Delete a line only if you want that source or thread to be eligible again.
 
 ## Install
 
@@ -38,6 +62,8 @@ linkedin-post-install
 
 1. Symlinks `~/.claude/skills/linkedin-post` to the skill in this repository, so edits take effect immediately. Use `--copy` to copy the files instead.
 2. Creates `~/.config/linkedin-post/profile.md` from the template if it does not exist. An existing profile is never overwritten.
+
+`post` also uses a Google Scholar MCP server when one is configured, and falls back to Chrome. X and LinkedIn must be signed in on that Chrome.
 
 Without pip, run `python3 -m linkedin_post.cli` from the repository root.
 
@@ -63,8 +89,10 @@ Budgets are normalized to EUR per working day before the comparison. A decline n
 linkedin_post/
   cli.py                  installer (linkedin-post-install)
   skill/SKILL.md          the skill itself
+  skill/history.py        used sources and commented threads
   skill/profile.example.md  private profile template
 tests/test_cli.py         installer and skill file checks
+tests/test_history.py     history helper
 AGENTS.md                 instructions for AI agents working on this repo
 CHANGELOG.md
 ```
