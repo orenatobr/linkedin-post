@@ -18,7 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `post` mode: publishes a post with an insight on AI trends researched on X, Google Scholar and Reddit, always citing the sources.
+- `post` mode: publishes a post with an insight on AI trends researched on X, Google Scholar and Hacker News, always citing the sources.
 - `comment` mode: comments on a recent post by a senior researcher or recruiter in the United States, Canada, Ireland, the United Kingdom or Australia.
 - `history.py`: records used sources and commented threads so neither is used twice.
 - Mirroring rule (rule 10): the reply carries a greeting or a sign-off only when the interlocutor's last message does, in an equivalent form.
