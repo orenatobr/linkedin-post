@@ -87,6 +87,7 @@ URLS
 - Kinds: `source` for the URLs behind a post, `thread` for a commented post.
 - `check` while choosing candidates. `add` right before publishing, with every URL of the run in one call.
 - Exit 0: all new. Exit 1: at least one already used, nothing recorded, pick another candidate. Exit 2 or any other error: fix the input or stop. Never publish without a successful `add`.
+- A retry inside the same run reuses that run's successful `add`; do not call `add` again.
 - Never edit or delete the history file. A URL stays used even if publishing fails afterwards.
 
 ## `post` mode
@@ -97,7 +98,7 @@ URLS
    - Forums: Reddit, for example r/MachineLearning, r/LocalLLaMA and r/mlops. Use Chrome.
    If one of the three cannot be reached, continue with the others and say so in the report.
 2. Pick one trend that touches the user's domains in the profile and where there is something to add.
-3. Open and read every source you will cite. Never cite from memory, from a search snippet or second hand. When an X or Reddit item discusses a paper, read the paper and count its link as one of the sources.
+3. Open and read every source you will cite. Never cite from memory, from a search snippet or second hand. When an X or Reddit item discusses a paper, read the paper and count its link as one of the sources. Cite and record each paper by its arXiv abstract URL when one exists, otherwise by its `https://doi.org/` link, using a Scholar, PDF mirror or publisher URL only when neither exists.
 4. Run `history.py check source` on every source URL. If any is used, drop that insight and pick another. A paper already used does not become new because someone else posted about it.
 5. Write the post in en-US: a first line that states the insight, then the user's own take (what it means in practice, a trade-off, an open question), ending with a question that invites replies. About 80 to 200 words, short paragraphs, at most 3 hashtags. Experience mentioned in first person must exist in the profile.
 6. Always cite: end with a `Sources:` list with author, title or platform, and link for each source. Every claim taken from a source must match what it says.
